@@ -481,7 +481,7 @@
   "2Z/USD:30m:short": false,
   "TRUST/USD:30m:long": false,
   "TRUST/USD:30m:short": false,
-  "KNTQ/USD:30m:long": true,
+  "KNTQ/USD:30m:long": false,
   "KNTQ/USD:30m:short": false,
   "AVNT/USD:30m:long": false,
   "AVNT/USD:30m:short": false,
