@@ -493,7 +493,7 @@
   "FIS/USD:4h:short": false,
   "HNT/USD:4h:long": false,
   "HNT/USD:4h:short": false,
-  "ROBO/USD:4h:long": false,
+  "ROBO/USD:4h:long": true,
   "ROBO/USD:4h:short": false,
   "ALICE/USD:4h:long": false,
   "ALICE/USD:4h:short": false,
