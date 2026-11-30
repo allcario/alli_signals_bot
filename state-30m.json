@@ -498,7 +498,7 @@
   "HNT/USD:30m:long": false,
   "HNT/USD:30m:short": false,
   "ROBO/USD:30m:long": false,
-  "ROBO/USD:30m:short": false,
+  "ROBO/USD:30m:short": true,
   "ALICE/USD:30m:long": false,
   "ALICE/USD:30m:short": false,
   "APT/USD:30m:long": false,
