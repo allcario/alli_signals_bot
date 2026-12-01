@@ -234,7 +234,7 @@
   "SAFE/USD:1h:long": false,
   "SAFE/USD:1h:short": false,
   "RIVER/USD:1h:long": false,
-  "RIVER/USD:1h:short": false,
+  "RIVER/USD:1h:short": true,
   "ATOM/USD:1h:long": false,
   "ATOM/USD:1h:short": false,
   "STORJ/USD:1h:long": false,
