@@ -1,7 +1,7 @@
 {
   "USDT/USD:1h:long": false,
   "USDT/USD:1h:short": false,
-  "BTC/USD:1h:long": false,
+  "BTC/USD:1h:long": true,
   "BTC/USD:1h:short": false,
   "USDC/USD:1h:long": false,
   "USDC/USD:1h:short": false,
@@ -163,7 +163,7 @@
   "PROS/USD:1h:short": false,
   "ZBCN/USD:1h:long": false,
   "ZBCN/USD:1h:short": false,
-  "CVX/USD:1h:long": true,
+  "CVX/USD:1h:long": false,
   "CVX/USD:1h:short": false,
   "AKT/USD:1h:long": false,
   "AKT/USD:1h:short": false,
