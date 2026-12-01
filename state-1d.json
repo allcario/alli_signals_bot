@@ -27,7 +27,7 @@
   "ADA/USD:1d:short": false,
   "TAO/USD:1d:long": false,
   "TAO/USD:1d:short": false,
-  "DOGE/USD:1d:long": false,
+  "DOGE/USD:1d:long": true,
   "DOGE/USD:1d:short": false,
   "ONDO/USD:1d:long": false,
   "ONDO/USD:1d:short": false,
@@ -127,7 +127,7 @@
   "BOB/USD:1d:short": false,
   "JTO/USD:1d:long": false,
   "JTO/USD:1d:short": true,
-  "JUP/USD:1d:long": true,
+  "JUP/USD:1d:long": false,
   "JUP/USD:1d:short": false,
   "COTI/USD:1d:long": false,
   "COTI/USD:1d:short": false,
@@ -175,7 +175,7 @@
   "MORPHO/USD:1d:short": false,
   "EIGEN/USD:1d:long": false,
   "EIGEN/USD:1d:short": false,
-  "SKY/USD:1d:long": false,
+  "SKY/USD:1d:long": true,
   "SKY/USD:1d:short": false,
   "AI/USD:1d:long": false,
   "AI/USD:1d:short": false,
@@ -752,5 +752,7 @@
   "PONS/USD:1d:long": false,
   "PONS/USD:1d:short": false,
   "FIGHT/USD:1d:long": false,
-  "FIGHT/USD:1d:short": false
+  "FIGHT/USD:1d:short": false,
+  "PACT/USD:1d:long": false,
+  "PACT/USD:1d:short": false
 }
