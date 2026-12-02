@@ -840,5 +840,7 @@
   "BFI/USD:4h:long": false,
   "BFI/USD:4h:short": false,
   "PACT/USD:4h:long": false,
-  "PACT/USD:4h:short": false
+  "PACT/USD:4h:short": false,
+  "BERA/USD:4h:long": false,
+  "BERA/USD:4h:short": false
 }
