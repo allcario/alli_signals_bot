@@ -784,7 +784,7 @@
   "PARTI/USD:4h:long": false,
   "PARTI/USD:4h:short": false,
   "SOFID/USD:4h:long": false,
-  "SOFID/USD:4h:short": false,
+  "SOFID/USD:4h:short": true,
   "ME/USD:4h:long": false,
   "ME/USD:4h:short": false,
   "EUROP/USD:4h:long": false,
@@ -842,5 +842,7 @@
   "PACT/USD:4h:long": false,
   "PACT/USD:4h:short": false,
   "BERA/USD:4h:long": false,
-  "BERA/USD:4h:short": false
+  "BERA/USD:4h:short": false,
+  "MEME/USD:4h:long": false,
+  "MEME/USD:4h:short": false
 }
