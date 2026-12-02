@@ -38,8 +38,8 @@
   "AAVE/USD:1d:long": false,
   "AAVE/USD:1d:short": false,
   "TRX/USD:1d:long": false,
-  "TRX/USD:1d:short": false,
-  "PUMP/USD:1d:long": false,
+  "TRX/USD:1d:short": true,
+  "PUMP/USD:1d:long": true,
   "PUMP/USD:1d:short": false,
   "XMR/USD:1d:long": false,
   "XMR/USD:1d:short": false,
@@ -487,7 +487,7 @@
   "TREE/USD:1d:short": false,
   "XMN/USD:1d:long": false,
   "XMN/USD:1d:short": false,
-  "XTZ/USD:1d:long": false,
+  "XTZ/USD:1d:long": true,
   "XTZ/USD:1d:short": false,
   "MET/USD:1d:long": false,
   "MET/USD:1d:short": false,
@@ -754,5 +754,7 @@
   "FIGHT/USD:1d:long": false,
   "FIGHT/USD:1d:short": false,
   "PACT/USD:1d:long": false,
-  "PACT/USD:1d:short": false
+  "PACT/USD:1d:short": false,
+  "MYX/USD:1d:long": false,
+  "MYX/USD:1d:short": false
 }
