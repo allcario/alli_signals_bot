@@ -202,7 +202,7 @@
   "BAT/USD:4h:long": false,
   "BAT/USD:4h:short": false,
   "PIEVERSE/USD:4h:long": false,
-  "PIEVERSE/USD:4h:short": true,
+  "PIEVERSE/USD:4h:short": false,
   "EURC/USD:4h:long": false,
   "EURC/USD:4h:short": false,
   "WLFI/USD:4h:long": false,
