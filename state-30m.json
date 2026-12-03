@@ -469,7 +469,7 @@
   "RARE/USD:30m:short": true,
   "SCRT/USD:30m:long": false,
   "SCRT/USD:30m:short": false,
-  "APE/USD:30m:long": true,
+  "APE/USD:30m:long": false,
   "APE/USD:30m:short": false,
   "USDPT/USD:30m:long": false,
   "USDPT/USD:30m:short": false,
