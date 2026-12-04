@@ -76,7 +76,7 @@
   "BCH/USD:30m:long": false,
   "BCH/USD:30m:short": false,
   "ALGO/USD:30m:long": false,
-  "ALGO/USD:30m:short": true,
+  "ALGO/USD:30m:short": false,
   "AERO/USD:30m:long": false,
   "AERO/USD:30m:short": false,
   "CRV/USD:30m:long": false,
