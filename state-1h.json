@@ -594,7 +594,7 @@
   "PEPECOIN/USD:1h:long": false,
   "PEPECOIN/USD:1h:short": false,
   "RAY/USD:1h:long": false,
-  "RAY/USD:1h:short": true,
+  "RAY/USD:1h:short": false,
   "AR/USD:1h:long": false,
   "AR/USD:1h:short": false,
   "BILLY/USD:1h:long": false,
