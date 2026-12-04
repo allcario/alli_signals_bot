@@ -858,7 +858,7 @@
   "SSV/USD:30m:long": false,
   "SSV/USD:30m:short": false,
   "EURCV/USD:30m:long": false,
-  "EURCV/USD:30m:short": false,
+  "EURCV/USD:30m:short": true,
   "BFI/USD:30m:long": false,
   "BFI/USD:30m:short": false,
   "PACT/USD:30m:long": false,
