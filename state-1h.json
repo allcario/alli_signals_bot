@@ -800,7 +800,7 @@
   "PARTI/USD:1h:long": false,
   "PARTI/USD:1h:short": false,
   "SOFID/USD:1h:long": false,
-  "SOFID/USD:1h:short": true,
+  "SOFID/USD:1h:short": false,
   "ME/USD:1h:long": false,
   "ME/USD:1h:short": false,
   "EUROP/USD:1h:long": false,
