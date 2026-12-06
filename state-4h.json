@@ -33,7 +33,7 @@
   "USDG/USD:4h:short": false,
   "EUR/USD:4h:long": false,
   "EUR/USD:4h:short": false,
-  "PEPE/USD:4h:long": false,
+  "PEPE/USD:4h:long": true,
   "PEPE/USD:4h:short": false,
   "SYN/USD:4h:long": false,
   "SYN/USD:4h:short": false,
@@ -51,7 +51,7 @@
   "VVV/USD:4h:short": false,
   "GBP/USD:4h:long": false,
   "GBP/USD:4h:short": false,
-  "XLM/USD:4h:long": false,
+  "XLM/USD:4h:long": true,
   "XLM/USD:4h:short": false,
   "ZAMA/USD:4h:long": false,
   "ZAMA/USD:4h:short": false,
@@ -846,5 +846,7 @@
   "MEME/USD:4h:long": false,
   "MEME/USD:4h:short": false,
   "PRO/USD:4h:long": false,
-  "PRO/USD:4h:short": false
+  "PRO/USD:4h:short": false,
+  "GFI/USD:4h:long": false,
+  "GFI/USD:4h:short": false
 }
