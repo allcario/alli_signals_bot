@@ -75,7 +75,7 @@
   "RE/USD:4h:short": false,
   "NEAR/USD:4h:long": false,
   "NEAR/USD:4h:short": false,
-  "STRK/USD:4h:long": true,
+  "STRK/USD:4h:long": false,
   "STRK/USD:4h:short": false,
   "ALLO/USD:4h:long": false,
   "ALLO/USD:4h:short": false,
