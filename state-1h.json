@@ -45,7 +45,7 @@
   "PLAY/USD:1h:short": false,
   "TAO/USD:1h:long": false,
   "TAO/USD:1h:short": false,
-  "LTC/USD:1h:long": false,
+  "LTC/USD:1h:long": true,
   "LTC/USD:1h:short": false,
   "GBP/USD:1h:long": true,
   "GBP/USD:1h:short": false,
