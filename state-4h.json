@@ -39,7 +39,7 @@
   "SYN/USD:4h:short": false,
   "PLAY/USD:4h:long": false,
   "PLAY/USD:4h:short": false,
-  "XMR/USD:4h:long": false,
+  "XMR/USD:4h:long": true,
   "XMR/USD:4h:short": false,
   "AKE/USD:4h:long": false,
   "AKE/USD:4h:short": false,
@@ -851,6 +851,6 @@
   "GFI/USD:4h:short": false,
   "AVAAI/USD:4h:long": false,
   "AVAAI/USD:4h:short": false,
-  "WELL/USD:4h:long": false,
+  "WELL/USD:4h:long": true,
   "WELL/USD:4h:short": false
 }
