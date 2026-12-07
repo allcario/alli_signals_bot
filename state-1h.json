@@ -293,7 +293,7 @@
   "ZEREBRO/USD:1h:short": false,
   "DCR/USD:1h:long": false,
   "DCR/USD:1h:short": false,
-  "USDE/USD:1h:long": true,
+  "USDE/USD:1h:long": false,
   "USDE/USD:1h:short": false,
   "PYTH/USD:1h:long": false,
   "PYTH/USD:1h:short": false,
