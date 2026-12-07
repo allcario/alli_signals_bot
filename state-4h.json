@@ -167,7 +167,7 @@
   "CVX/USD:4h:short": false,
   "TRUMP/USD:4h:long": false,
   "TRUMP/USD:4h:short": false,
-  "XCN/USD:4h:long": true,
+  "XCN/USD:4h:long": false,
   "XCN/USD:4h:short": false,
   "JTO/USD:4h:long": false,
   "JTO/USD:4h:short": false,
@@ -848,5 +848,9 @@
   "PRO/USD:4h:long": false,
   "PRO/USD:4h:short": false,
   "GFI/USD:4h:long": false,
-  "GFI/USD:4h:short": false
+  "GFI/USD:4h:short": false,
+  "AVAAI/USD:4h:long": false,
+  "AVAAI/USD:4h:short": false,
+  "WELL/USD:4h:long": false,
+  "WELL/USD:4h:short": false
 }
