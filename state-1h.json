@@ -795,7 +795,7 @@
   "RLS/USD:1h:short": false,
   "OUSD/USD:1h:long": false,
   "OUSD/USD:1h:short": false,
-  "VELO/USD:1h:long": false,
+  "VELO/USD:1h:long": true,
   "VELO/USD:1h:short": false,
   "PARTI/USD:1h:long": false,
   "PARTI/USD:1h:short": false,
