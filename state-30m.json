@@ -145,7 +145,7 @@
   "RENDER/USD:30m:short": false,
   "ENA/USD:30m:long": false,
   "ENA/USD:30m:short": false,
-  "AKT/USD:30m:long": false,
+  "AKT/USD:30m:long": true,
   "AKT/USD:30m:short": false,
   "ZRO/USD:30m:long": false,
   "ZRO/USD:30m:short": false,
@@ -199,7 +199,7 @@
   "FIL/USD:30m:short": false,
   "RIVER/USD:30m:long": false,
   "RIVER/USD:30m:short": false,
-  "MON/USD:30m:long": true,
+  "MON/USD:30m:long": false,
   "MON/USD:30m:short": false,
   "PROS/USD:30m:long": false,
   "PROS/USD:30m:short": false,
@@ -876,5 +876,5 @@
   "AVAAI/USD:30m:long": false,
   "AVAAI/USD:30m:short": false,
   "WELL/USD:30m:long": false,
-  "WELL/USD:30m:short": true
+  "WELL/USD:30m:short": false
 }
