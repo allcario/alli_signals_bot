@@ -714,7 +714,7 @@
   "CELR/USD:30m:long": false,
   "CELR/USD:30m:short": false,
   "ZETA/USD:30m:long": false,
-  "ZETA/USD:30m:short": false,
+  "ZETA/USD:30m:short": true,
   "GNOT/USD:30m:long": false,
   "GNOT/USD:30m:short": false,
   "ALEO/USD:30m:long": false,
