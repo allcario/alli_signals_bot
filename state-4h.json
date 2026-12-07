@@ -1,5 +1,5 @@
 {
-  "USDT/USD:4h:long": false,
+  "USDT/USD:4h:long": true,
   "USDT/USD:4h:short": false,
   "BTC/USD:4h:long": false,
   "BTC/USD:4h:short": false,
@@ -199,7 +199,7 @@
   "XDC/USD:4h:short": false,
   "ADI/USD:4h:long": false,
   "ADI/USD:4h:short": false,
-  "BAT/USD:4h:long": false,
+  "BAT/USD:4h:long": true,
   "BAT/USD:4h:short": false,
   "PIEVERSE/USD:4h:long": true,
   "PIEVERSE/USD:4h:short": false,
@@ -235,7 +235,7 @@
   "US/USD:4h:short": false,
   "THQ/USD:4h:long": false,
   "THQ/USD:4h:short": false,
-  "ATOM/USD:4h:long": false,
+  "ATOM/USD:4h:long": true,
   "ATOM/USD:4h:short": false,
   "SXT/USD:4h:long": false,
   "SXT/USD:4h:short": false,
@@ -279,7 +279,7 @@
   "OP/USD:4h:short": false,
   "DCR/USD:4h:long": false,
   "DCR/USD:4h:short": false,
-  "FLR/USD:4h:long": false,
+  "FLR/USD:4h:long": true,
   "FLR/USD:4h:short": false,
   "ZEREBRO/USD:4h:long": false,
   "ZEREBRO/USD:4h:short": false,
@@ -851,6 +851,6 @@
   "GFI/USD:4h:short": false,
   "AVAAI/USD:4h:long": false,
   "AVAAI/USD:4h:short": false,
-  "WELL/USD:4h:long": true,
+  "WELL/USD:4h:long": false,
   "WELL/USD:4h:short": false
 }
