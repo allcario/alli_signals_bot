@@ -163,7 +163,7 @@
   "THQ/USD:30m:short": false,
   "CAP/USD:30m:long": false,
   "CAP/USD:30m:short": false,
-  "FARTCOIN/USD:30m:long": false,
+  "FARTCOIN/USD:30m:long": true,
   "FARTCOIN/USD:30m:short": false,
   "SPX/USD:30m:long": false,
   "SPX/USD:30m:short": false,
@@ -185,7 +185,7 @@
   "MORPHO/USD:30m:short": false,
   "RE/USD:30m:long": false,
   "RE/USD:30m:short": false,
-  "ARB/USD:30m:long": true,
+  "ARB/USD:30m:long": false,
   "ARB/USD:30m:short": false,
   "EVAA/USD:30m:long": false,
   "EVAA/USD:30m:short": false,
@@ -882,5 +882,7 @@
   "WBT/USD:30m:long": false,
   "WBT/USD:30m:short": false,
   "ANTS/USD:30m:long": false,
-  "ANTS/USD:30m:short": false
+  "ANTS/USD:30m:short": false,
+  "USAT/USD:30m:long": false,
+  "USAT/USD:30m:short": false
 }
