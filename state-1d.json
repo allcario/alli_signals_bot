@@ -90,7 +90,7 @@
   "PENGU/USD:1d:long": false,
   "PENGU/USD:1d:short": false,
   "CRV/USD:1d:long": false,
-  "CRV/USD:1d:short": true,
+  "CRV/USD:1d:short": false,
   "XAUT/USD:1d:long": false,
   "XAUT/USD:1d:short": false,
   "EUL/USD:1d:long": false,
@@ -660,7 +660,7 @@
   "RSR/USD:1d:long": false,
   "RSR/USD:1d:short": false,
   "LIGHTER/USD:1d:long": false,
-  "LIGHTER/USD:1d:short": true,
+  "LIGHTER/USD:1d:short": false,
   "IP/USD:1d:long": false,
   "IP/USD:1d:short": false,
   "OSMO/USD:1d:long": false,
@@ -772,5 +772,11 @@
   "ZETA/USD:1d:long": false,
   "ZETA/USD:1d:short": false,
   "AZTEC/USD:1d:long": false,
-  "AZTEC/USD:1d:short": false
+  "AZTEC/USD:1d:short": false,
+  "WIN/USD:1d:long": false,
+  "WIN/USD:1d:short": false,
+  "WBT/USD:1d:long": false,
+  "WBT/USD:1d:short": false,
+  "WCT/USD:1d:long": false,
+  "WCT/USD:1d:short": false
 }
