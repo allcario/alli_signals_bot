@@ -882,5 +882,5 @@
   "WBT/USD:30m:long": false,
   "WBT/USD:30m:short": false,
   "ANTS/USD:30m:long": false,
-  "ANTS/USD:30m:short": false
+  "ANTS/USD:30m:short": true
 }
