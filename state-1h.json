@@ -2,7 +2,7 @@
   "USDT/USD:1h:long": false,
   "USDT/USD:1h:short": false,
   "BTC/USD:1h:long": false,
-  "BTC/USD:1h:short": false,
+  "BTC/USD:1h:short": true,
   "USDC/USD:1h:long": false,
   "USDC/USD:1h:short": false,
   "ETH/USD:1h:long": false,
@@ -117,7 +117,7 @@
   "AUD/USD:1h:short": false,
   "FARTCOIN/USD:1h:long": false,
   "FARTCOIN/USD:1h:short": false,
-  "FET/USD:1h:long": true,
+  "FET/USD:1h:long": false,
   "FET/USD:1h:short": false,
   "WIF/USD:1h:long": false,
   "WIF/USD:1h:short": false,
@@ -827,7 +827,7 @@
   "IMX/USD:1h:short": true,
   "VINE/USD:1h:long": false,
   "VINE/USD:1h:short": false,
-  "PEARL/USD:1h:long": true,
+  "PEARL/USD:1h:long": false,
   "PEARL/USD:1h:short": false,
   "SPACE/USD:1h:long": false,
   "SPACE/USD:1h:short": false,
@@ -878,5 +878,5 @@
   "WBT/USD:1h:long": true,
   "WBT/USD:1h:short": false,
   "USAT/USD:1h:long": false,
-  "USAT/USD:1h:short": false
+  "USAT/USD:1h:short": true
 }
