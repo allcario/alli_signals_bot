@@ -80,7 +80,7 @@
   "PENGU/USD:1h:long": false,
   "PENGU/USD:1h:short": false,
   "ALLO/USD:1h:long": false,
-  "ALLO/USD:1h:short": false,
+  "ALLO/USD:1h:short": true,
   "HBAR/USD:1h:long": false,
   "HBAR/USD:1h:short": false,
   "WEMIX/USD:1h:long": false,
@@ -863,7 +863,7 @@
   "BERA/USD:1h:short": false,
   "MEME/USD:1h:long": false,
   "MEME/USD:1h:short": false,
-  "XTEN/USD:1h:long": true,
+  "XTEN/USD:1h:long": false,
   "XTEN/USD:1h:short": false,
   "PRO/USD:1h:long": false,
   "PRO/USD:1h:short": false,
@@ -878,5 +878,5 @@
   "WBT/USD:1h:long": true,
   "WBT/USD:1h:short": false,
   "USAT/USD:1h:long": false,
-  "USAT/USD:1h:short": true
+  "USAT/USD:1h:short": false
 }
