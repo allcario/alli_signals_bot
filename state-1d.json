@@ -104,7 +104,7 @@
   "PAXG/USD:1d:long": false,
   "PAXG/USD:1d:short": false,
   "NIL/USD:1d:long": false,
-  "NIL/USD:1d:short": true,
+  "NIL/USD:1d:short": false,
   "ADI/USD:1d:long": false,
   "ADI/USD:1d:short": false,
   "HBAR/USD:1d:long": false,
@@ -146,7 +146,7 @@
   "SEI/USD:1d:long": false,
   "SEI/USD:1d:short": false,
   "ZRO/USD:1d:long": false,
-  "ZRO/USD:1d:short": true,
+  "ZRO/USD:1d:short": false,
   "QNT/USD:1d:long": false,
   "QNT/USD:1d:short": false,
   "TON/USD:1d:long": false,
@@ -778,5 +778,7 @@
   "WBT/USD:1d:long": false,
   "WBT/USD:1d:short": false,
   "WCT/USD:1d:long": false,
-  "WCT/USD:1d:short": false
+  "WCT/USD:1d:short": false,
+  "USAT/USD:1d:long": false,
+  "USAT/USD:1d:short": false
 }
