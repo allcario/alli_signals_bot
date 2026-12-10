@@ -158,7 +158,7 @@
   "TON/USD:30m:long": false,
   "TON/USD:30m:short": false,
   "STRK/USD:30m:long": false,
-  "STRK/USD:30m:short": false,
+  "STRK/USD:30m:short": true,
   "THQ/USD:30m:long": false,
   "THQ/USD:30m:short": false,
   "CAP/USD:30m:long": false,
@@ -884,5 +884,5 @@
   "ANTS/USD:30m:long": true,
   "ANTS/USD:30m:short": false,
   "USAT/USD:30m:long": false,
-  "USAT/USD:30m:short": true
+  "USAT/USD:30m:short": false
 }
