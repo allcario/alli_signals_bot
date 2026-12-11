@@ -520,7 +520,7 @@
   "FUN/USD:1h:long": false,
   "FUN/USD:1h:short": false,
   "PORTAL/USD:1h:long": false,
-  "PORTAL/USD:1h:short": false,
+  "PORTAL/USD:1h:short": true,
   "CAKE/USD:1h:long": false,
   "CAKE/USD:1h:short": false,
   "BASED/USD:1h:long": false,
