@@ -516,7 +516,7 @@
   "FUN/USD:30m:long": false,
   "FUN/USD:30m:short": false,
   "PORTAL/USD:30m:long": false,
-  "PORTAL/USD:30m:short": true,
+  "PORTAL/USD:30m:short": false,
   "CAKE/USD:30m:long": false,
   "CAKE/USD:30m:short": false,
   "BASED/USD:30m:long": false,
@@ -890,5 +890,7 @@
   "UMA/USD:30m:long": false,
   "UMA/USD:30m:short": false,
   "WOO/USD:30m:long": false,
-  "WOO/USD:30m:short": false
+  "WOO/USD:30m:short": false,
+  "MOG/USD:30m:long": false,
+  "MOG/USD:30m:short": false
 }
