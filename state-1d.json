@@ -730,7 +730,7 @@
   "REKT/USD:1d:long": false,
   "REKT/USD:1d:short": false,
   "SOFID/USD:1d:long": false,
-  "SOFID/USD:1d:short": true,
+  "SOFID/USD:1d:short": false,
   "USTABLES/USD:1d:long": false,
   "USTABLES/USD:1d:short": false,
   "USDGO/USD:1d:long": false,
@@ -782,5 +782,11 @@
   "USAT/USD:1d:long": false,
   "USAT/USD:1d:short": false,
   "UMA/USD:1d:long": false,
-  "UMA/USD:1d:short": false
+  "UMA/USD:1d:short": false,
+  "WOO/USD:1d:long": true,
+  "WOO/USD:1d:short": false,
+  "MOG/USD:1d:long": false,
+  "MOG/USD:1d:short": false,
+  "CT/USD:1d:long": false,
+  "CT/USD:1d:short": false
 }
