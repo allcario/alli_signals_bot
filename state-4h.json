@@ -225,7 +225,7 @@
   "JUP/USD:4h:short": false,
   "SAFE/USD:4h:long": false,
   "SAFE/USD:4h:short": false,
-  "RIVER/USD:4h:long": true,
+  "RIVER/USD:4h:long": false,
   "RIVER/USD:4h:short": false,
   "STORJ/USD:4h:long": false,
   "STORJ/USD:4h:short": false,
@@ -279,7 +279,7 @@
   "OP/USD:4h:short": false,
   "DCR/USD:4h:long": false,
   "DCR/USD:4h:short": false,
-  "FLR/USD:4h:long": false,
+  "FLR/USD:4h:long": true,
   "FLR/USD:4h:short": false,
   "ZEREBRO/USD:4h:long": false,
   "ZEREBRO/USD:4h:short": false,
@@ -344,7 +344,7 @@
   "SHX/USD:4h:long": false,
   "SHX/USD:4h:short": false,
   "BLESS/USD:4h:long": false,
-  "BLESS/USD:4h:short": true,
+  "BLESS/USD:4h:short": false,
   "KSM/USD:4h:long": false,
   "KSM/USD:4h:short": false,
   "AEVO/USD:4h:long": false,
@@ -866,5 +866,7 @@
   "WOO/USD:4h:long": false,
   "WOO/USD:4h:short": false,
   "MOG/USD:4h:long": false,
-  "MOG/USD:4h:short": true
+  "MOG/USD:4h:short": true,
+  "PNUT/USD:4h:long": false,
+  "PNUT/USD:4h:short": false
 }
