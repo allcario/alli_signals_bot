@@ -597,7 +597,7 @@
   "RAY/USD:30m:short": false,
   "DGAI/USD:30m:long": false,
   "DGAI/USD:30m:short": false,
-  "GIGA/USD:30m:long": true,
+  "GIGA/USD:30m:long": false,
   "GIGA/USD:30m:short": false,
   "PWT/USD:30m:long": false,
   "PWT/USD:30m:short": false,
