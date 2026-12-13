@@ -1,6 +1,6 @@
 {
   "USDT/USD:1h:long": false,
-  "USDT/USD:1h:short": true,
+  "USDT/USD:1h:short": false,
   "BTC/USD:1h:long": false,
   "BTC/USD:1h:short": false,
   "USDC/USD:1h:long": false,
@@ -529,7 +529,7 @@
   "SOMI/USD:1h:short": false,
   "AB/USD:1h:long": false,
   "AB/USD:1h:short": false,
-  "WBTC/USD:1h:long": true,
+  "WBTC/USD:1h:long": false,
   "WBTC/USD:1h:short": false,
   "SHAPE/USD:1h:long": false,
   "SHAPE/USD:1h:short": false,
