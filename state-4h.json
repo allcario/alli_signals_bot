@@ -55,7 +55,7 @@
   "XLM/USD:4h:short": false,
   "ZAMA/USD:4h:long": false,
   "ZAMA/USD:4h:short": false,
-  "TRX/USD:4h:long": false,
+  "TRX/USD:4h:long": true,
   "TRX/USD:4h:short": false,
   "GWEI/USD:4h:long": false,
   "GWEI/USD:4h:short": false,
@@ -98,7 +98,7 @@
   "CRV/USD:4h:long": false,
   "CRV/USD:4h:short": false,
   "KAS/USD:4h:long": false,
-  "KAS/USD:4h:short": false,
+  "KAS/USD:4h:short": true,
   "USELESS/USD:4h:long": false,
   "USELESS/USD:4h:short": false,
   "TON/USD:4h:long": false,
@@ -868,5 +868,7 @@
   "MOG/USD:4h:long": false,
   "MOG/USD:4h:short": false,
   "PNUT/USD:4h:long": false,
-  "PNUT/USD:4h:short": false
+  "PNUT/USD:4h:short": false,
+  "TMX/USD:4h:long": false,
+  "TMX/USD:4h:short": false
 }
