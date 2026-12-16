@@ -731,7 +731,7 @@
   "NMR/USD:1h:short": false,
   "SN64/USD:1h:long": false,
   "SN64/USD:1h:short": false,
-  "PONS/USD:1h:long": true,
+  "PONS/USD:1h:long": false,
   "PONS/USD:1h:short": false,
   "XDP/USD:1h:long": false,
   "XDP/USD:1h:short": false,
