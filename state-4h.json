@@ -1,6 +1,6 @@
 {
   "USDT/USD:4h:long": false,
-  "USDT/USD:4h:short": true,
+  "USDT/USD:4h:short": false,
   "BTC/USD:4h:long": false,
   "BTC/USD:4h:short": false,
   "USDC/USD:4h:long": false,
@@ -30,7 +30,7 @@
   "EUL/USD:4h:long": false,
   "EUL/USD:4h:short": false,
   "USDG/USD:4h:long": false,
-  "USDG/USD:4h:short": false,
+  "USDG/USD:4h:short": true,
   "EUR/USD:4h:long": false,
   "EUR/USD:4h:short": false,
   "PEPE/USD:4h:long": false,
@@ -150,7 +150,7 @@
   "PTB/USD:4h:long": false,
   "PTB/USD:4h:short": false,
   "AKT/USD:4h:long": false,
-  "AKT/USD:4h:short": true,
+  "AKT/USD:4h:short": false,
   "LCX/USD:4h:long": false,
   "LCX/USD:4h:short": false,
   "BCH/USD:4h:long": false,
@@ -185,7 +185,7 @@
   "MANA/USD:4h:short": false,
   "DASH/USD:4h:long": false,
   "DASH/USD:4h:short": false,
-  "SPX/USD:4h:long": true,
+  "SPX/USD:4h:long": false,
   "SPX/USD:4h:short": false,
   "POL/USD:4h:long": false,
   "POL/USD:4h:short": false,
@@ -202,7 +202,7 @@
   "BAT/USD:4h:long": false,
   "BAT/USD:4h:short": false,
   "PIEVERSE/USD:4h:long": false,
-  "PIEVERSE/USD:4h:short": true,
+  "PIEVERSE/USD:4h:short": false,
   "EURC/USD:4h:long": false,
   "EURC/USD:4h:short": false,
   "WLFI/USD:4h:long": false,
@@ -874,5 +874,7 @@
   "SAPIEN/USD:4h:long": false,
   "SAPIEN/USD:4h:short": false,
   "ZRX/USD:4h:long": true,
-  "ZRX/USD:4h:short": false
+  "ZRX/USD:4h:short": false,
+  "FXS/USD:4h:long": true,
+  "FXS/USD:4h:short": false
 }
