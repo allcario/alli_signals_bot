@@ -113,11 +113,11 @@
   "LUNC/USD:4h:short": false,
   "FET/USD:4h:long": false,
   "FET/USD:4h:short": false,
-  "ALGO/USD:4h:long": true,
+  "ALGO/USD:4h:long": false,
   "ALGO/USD:4h:short": false,
-  "AUD/USD:4h:long": true,
+  "AUD/USD:4h:long": false,
   "AUD/USD:4h:short": false,
-  "PUMP/USD:4h:long": true,
+  "PUMP/USD:4h:long": false,
   "PUMP/USD:4h:short": false,
   "WIF/USD:4h:long": false,
   "WIF/USD:4h:short": false,
@@ -573,7 +573,7 @@
   "SPK/USD:4h:short": false,
   "WFB/USD:4h:long": false,
   "WFB/USD:4h:short": false,
-  "ARX/USD:4h:long": true,
+  "ARX/USD:4h:long": false,
   "ARX/USD:4h:short": false,
   "SUPER/USD:4h:long": false,
   "SUPER/USD:4h:short": false,
@@ -880,5 +880,7 @@
   "NOT/USD:4h:long": false,
   "NOT/USD:4h:short": false,
   "DAG/USD:4h:long": false,
-  "DAG/USD:4h:short": true
+  "DAG/USD:4h:short": false,
+  "ANTS/USD:4h:long": true,
+  "ANTS/USD:4h:short": false
 }
