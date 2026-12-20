@@ -457,7 +457,7 @@
   "JITOSOL/USD:4h:short": false,
   "BTR/USD:4h:long": false,
   "BTR/USD:4h:short": false,
-  "MOVR/USD:4h:long": true,
+  "MOVR/USD:4h:long": false,
   "MOVR/USD:4h:short": false,
   "LSK/USD:4h:long": false,
   "LSK/USD:4h:short": false,
