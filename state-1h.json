@@ -900,7 +900,7 @@
   "NOT/USD:1h:long": false,
   "NOT/USD:1h:short": false,
   "GEN/USD:1h:long": false,
-  "GEN/USD:1h:short": false,
+  "GEN/USD:1h:short": true,
   "DAG/USD:1h:long": false,
   "DAG/USD:1h:short": false,
   "ANTS/USD:1h:long": false,
