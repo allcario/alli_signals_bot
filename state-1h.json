@@ -106,7 +106,7 @@
   "CRV/USD:1h:long": false,
   "CRV/USD:1h:short": false,
   "USELESS/USD:1h:long": false,
-  "USELESS/USD:1h:short": true,
+  "USELESS/USD:1h:short": false,
   "FLOKI/USD:1h:long": false,
   "FLOKI/USD:1h:short": false,
   "LUNC/USD:1h:long": false,
