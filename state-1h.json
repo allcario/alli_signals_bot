@@ -106,12 +106,12 @@
   "CRV/USD:1h:long": false,
   "CRV/USD:1h:short": false,
   "USELESS/USD:1h:long": false,
-  "USELESS/USD:1h:short": false,
+  "USELESS/USD:1h:short": true,
   "FLOKI/USD:1h:long": false,
   "FLOKI/USD:1h:short": false,
   "LUNC/USD:1h:long": false,
   "LUNC/USD:1h:short": false,
-  "ALGO/USD:1h:long": false,
+  "ALGO/USD:1h:long": true,
   "ALGO/USD:1h:short": false,
   "AUD/USD:1h:long": false,
   "AUD/USD:1h:short": false,
@@ -732,7 +732,7 @@
   "SN64/USD:1h:long": false,
   "SN64/USD:1h:short": false,
   "PONS/USD:1h:long": false,
-  "PONS/USD:1h:short": false,
+  "PONS/USD:1h:short": true,
   "XDP/USD:1h:long": false,
   "XDP/USD:1h:short": false,
   "SWEAT/USD:1h:long": false,
@@ -906,5 +906,7 @@
   "ANTS/USD:1h:long": false,
   "ANTS/USD:1h:short": false,
   "APENFT/USD:1h:long": false,
-  "APENFT/USD:1h:short": false
+  "APENFT/USD:1h:short": false,
+  "RARI/USD:1h:long": false,
+  "RARI/USD:1h:short": false
 }
