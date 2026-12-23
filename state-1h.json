@@ -90,7 +90,7 @@
   "DAI/USD:1h:long": false,
   "DAI/USD:1h:short": false,
   "CC/USD:1h:long": false,
-  "CC/USD:1h:short": false,
+  "CC/USD:1h:short": true,
   "PAXG/USD:1h:long": false,
   "PAXG/USD:1h:short": false,
   "VELVET/USD:1h:long": false,
