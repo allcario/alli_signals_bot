@@ -784,7 +784,7 @@
   "MASK/USD:30m:long": false,
   "MASK/USD:30m:short": false,
   "INIT/USD:30m:long": false,
-  "INIT/USD:30m:short": false,
+  "INIT/USD:30m:short": true,
   "UP/USD:30m:long": false,
   "UP/USD:30m:short": false,
   "IN/USD:30m:long": false,
@@ -908,7 +908,7 @@
   "DAG/USD:30m:long": false,
   "DAG/USD:30m:short": false,
   "APENFT/USD:30m:long": false,
-  "APENFT/USD:30m:short": true,
+  "APENFT/USD:30m:short": false,
   "RARI/USD:30m:long": false,
   "RARI/USD:30m:short": false
 }
