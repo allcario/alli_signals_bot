@@ -908,7 +908,7 @@
   "DAG/USD:30m:long": false,
   "DAG/USD:30m:short": false,
   "APENFT/USD:30m:long": false,
-  "APENFT/USD:30m:short": false,
+  "APENFT/USD:30m:short": true,
   "RARI/USD:30m:long": false,
   "RARI/USD:30m:short": false
 }
