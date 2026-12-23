@@ -1,5 +1,5 @@
 {
-  "USDT/USD:30m:long": false,
+  "USDT/USD:30m:long": true,
   "USDT/USD:30m:short": false,
   "BTC/USD:30m:long": false,
   "BTC/USD:30m:short": false,
@@ -199,7 +199,7 @@
   "FIL/USD:30m:short": false,
   "RIVER/USD:30m:long": true,
   "RIVER/USD:30m:short": false,
-  "MON/USD:30m:long": true,
+  "MON/USD:30m:long": false,
   "MON/USD:30m:short": false,
   "PROS/USD:30m:long": false,
   "PROS/USD:30m:short": false,
@@ -240,7 +240,7 @@
   "LMWR/USD:30m:long": true,
   "LMWR/USD:30m:short": false,
   "SKY/USD:30m:long": false,
-  "SKY/USD:30m:short": true,
+  "SKY/USD:30m:short": false,
   "UAI/USD:30m:long": false,
   "UAI/USD:30m:short": false,
   "MANTRA/USD:30m:long": true,
@@ -912,5 +912,5 @@
   "RARI/USD:30m:long": false,
   "RARI/USD:30m:short": false,
   "CHZ/USD:30m:long": false,
-  "CHZ/USD:30m:short": false
+  "CHZ/USD:30m:short": true
 }
