@@ -158,11 +158,11 @@
   "TON/USD:30m:long": false,
   "TON/USD:30m:short": false,
   "STRK/USD:30m:long": false,
-  "STRK/USD:30m:short": false,
+  "STRK/USD:30m:short": true,
   "THQ/USD:30m:long": false,
   "THQ/USD:30m:short": false,
   "CAP/USD:30m:long": false,
-  "CAP/USD:30m:short": true,
+  "CAP/USD:30m:short": false,
   "FARTCOIN/USD:30m:long": false,
   "FARTCOIN/USD:30m:short": false,
   "SPX/USD:30m:long": false,
@@ -902,7 +902,7 @@
   "FXS/USD:30m:long": false,
   "FXS/USD:30m:short": false,
   "GEN/USD:30m:long": false,
-  "GEN/USD:30m:short": true,
+  "GEN/USD:30m:short": false,
   "NOT/USD:30m:long": true,
   "NOT/USD:30m:short": false,
   "DAG/USD:30m:long": false,
@@ -910,5 +910,7 @@
   "APENFT/USD:30m:long": false,
   "APENFT/USD:30m:short": false,
   "RARI/USD:30m:long": false,
-  "RARI/USD:30m:short": false
+  "RARI/USD:30m:short": false,
+  "CHZ/USD:30m:long": false,
+  "CHZ/USD:30m:short": false
 }
