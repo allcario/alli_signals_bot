@@ -88,9 +88,9 @@
   "PENGU/USD:30m:long": false,
   "PENGU/USD:30m:short": false,
   "PAXG/USD:30m:long": false,
-  "PAXG/USD:30m:short": false,
+  "PAXG/USD:30m:short": true,
   "HBAR/USD:30m:long": false,
-  "HBAR/USD:30m:short": true,
+  "HBAR/USD:30m:short": false,
   "CC/USD:30m:long": false,
   "CC/USD:30m:short": false,
   "XAUT/USD:30m:long": false,
@@ -912,5 +912,5 @@
   "RARI/USD:30m:long": false,
   "RARI/USD:30m:short": false,
   "CHZ/USD:30m:long": false,
-  "CHZ/USD:30m:short": false
+  "CHZ/USD:30m:short": true
 }
