@@ -881,7 +881,7 @@
   "NOT/USD:4h:short": false,
   "DAG/USD:4h:long": false,
   "DAG/USD:4h:short": false,
-  "ANTS/USD:4h:long": false,
+  "ANTS/USD:4h:long": true,
   "ANTS/USD:4h:short": false,
   "APENFT/USD:4h:long": false,
   "APENFT/USD:4h:short": false,
