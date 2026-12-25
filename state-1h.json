@@ -827,7 +827,7 @@
   "IMX/USD:1h:short": false,
   "VINE/USD:1h:long": false,
   "VINE/USD:1h:short": false,
-  "PEARL/USD:1h:long": true,
+  "PEARL/USD:1h:long": false,
   "PEARL/USD:1h:short": false,
   "SPACE/USD:1h:long": false,
   "SPACE/USD:1h:short": false,
