@@ -343,7 +343,7 @@
   "TAKE/USD:4h:short": false,
   "SHX/USD:4h:long": false,
   "SHX/USD:4h:short": false,
-  "BLESS/USD:4h:long": false,
+  "BLESS/USD:4h:long": true,
   "BLESS/USD:4h:short": false,
   "KSM/USD:4h:long": false,
   "KSM/USD:4h:short": false,
