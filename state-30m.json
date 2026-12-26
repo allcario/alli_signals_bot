@@ -208,7 +208,7 @@
   "NANO/USD:30m:long": false,
   "NANO/USD:30m:short": false,
   "TRAC/USD:30m:long": false,
-  "TRAC/USD:30m:short": true,
+  "TRAC/USD:30m:short": false,
   "ACH/USD:30m:long": false,
   "ACH/USD:30m:short": false,
   "ZBCN/USD:30m:long": false,
