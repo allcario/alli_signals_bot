@@ -10,7 +10,7 @@
   "SOL/USD:4h:long": false,
   "SOL/USD:4h:short": false,
   "DOGE/USD:4h:long": false,
-  "DOGE/USD:4h:short": false,
+  "DOGE/USD:4h:short": true,
   "XRP/USD:4h:long": false,
   "XRP/USD:4h:short": false,
   "ESPORTS/USD:4h:long": false,
@@ -34,7 +34,7 @@
   "EUR/USD:4h:long": false,
   "EUR/USD:4h:short": false,
   "PEPE/USD:4h:long": false,
-  "PEPE/USD:4h:short": false,
+  "PEPE/USD:4h:short": true,
   "SYN/USD:4h:long": false,
   "SYN/USD:4h:short": false,
   "PLAY/USD:4h:long": false,
@@ -45,7 +45,7 @@
   "AKE/USD:4h:short": false,
   "LTC/USD:4h:long": false,
   "LTC/USD:4h:short": false,
-  "TAO/USD:4h:long": true,
+  "TAO/USD:4h:long": false,
   "TAO/USD:4h:short": false,
   "VVV/USD:4h:long": false,
   "VVV/USD:4h:short": false,
@@ -894,5 +894,7 @@
   "GEN/USD:4h:long": false,
   "GEN/USD:4h:short": false,
   "STRN/USD:4h:long": false,
-  "STRN/USD:4h:short": false
+  "STRN/USD:4h:short": false,
+  "SAHARA/USD:4h:long": true,
+  "SAHARA/USD:4h:short": false
 }
