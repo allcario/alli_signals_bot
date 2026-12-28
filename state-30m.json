@@ -259,7 +259,7 @@
   "AUSD/USD:30m:short": false,
   "PENDLE/USD:30m:long": false,
   "PENDLE/USD:30m:short": false,
-  "CVX/USD:30m:long": false,
+  "CVX/USD:30m:long": true,
   "CVX/USD:30m:short": false,
   "XMN/USD:30m:long": false,
   "XMN/USD:30m:short": false,
