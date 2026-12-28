@@ -752,7 +752,7 @@
   "PONS/USD:1d:long": false,
   "PONS/USD:1d:short": false,
   "FIGHT/USD:1d:long": false,
-  "FIGHT/USD:1d:short": false,
+  "FIGHT/USD:1d:short": true,
   "PACT/USD:1d:long": false,
   "PACT/USD:1d:short": false,
   "MYX/USD:1d:long": false,
