@@ -901,7 +901,7 @@
   "ZRX/USD:30m:short": false,
   "FXS/USD:30m:long": false,
   "FXS/USD:30m:short": false,
-  "GEN/USD:30m:long": true,
+  "GEN/USD:30m:long": false,
   "GEN/USD:30m:short": false,
   "NOT/USD:30m:long": true,
   "NOT/USD:30m:short": false,
