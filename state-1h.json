@@ -184,7 +184,7 @@
   "SKY/USD:1h:long": false,
   "SKY/USD:1h:short": false,
   "MANA/USD:1h:long": false,
-  "MANA/USD:1h:short": true,
+  "MANA/USD:1h:short": false,
   "M/USD:1h:long": false,
   "M/USD:1h:short": false,
   "POPCAT/USD:1h:long": false,
@@ -257,7 +257,7 @@
   "TIA/USD:1h:short": false,
   "XAUT/USD:1h:long": false,
   "XAUT/USD:1h:short": false,
-  "ZRO/USD:1h:long": false,
+  "ZRO/USD:1h:long": true,
   "ZRO/USD:1h:short": false,
   "ARB/USD:1h:long": false,
   "ARB/USD:1h:short": false,
@@ -912,5 +912,7 @@
   "CHZ/USD:1h:long": false,
   "CHZ/USD:1h:short": false,
   "SAHARA/USD:1h:long": false,
-  "SAHARA/USD:1h:short": false
+  "SAHARA/USD:1h:short": false,
+  "JST/USD:1h:long": false,
+  "JST/USD:1h:short": false
 }
