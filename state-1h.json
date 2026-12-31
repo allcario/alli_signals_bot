@@ -64,7 +64,7 @@
   "LINK/USD:1h:long": false,
   "LINK/USD:1h:short": false,
   "ONDO/USD:1h:long": false,
-  "ONDO/USD:1h:short": false,
+  "ONDO/USD:1h:short": true,
   "AAVE/USD:1h:long": false,
   "AAVE/USD:1h:short": false,
   "WLD/USD:1h:long": false,
