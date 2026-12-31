@@ -59,7 +59,7 @@
   "DOT/USD:1d:short": false,
   "PLAY/USD:1d:long": false,
   "PLAY/USD:1d:short": false,
-  "UNI/USD:1d:long": false,
+  "UNI/USD:1d:long": true,
   "UNI/USD:1d:short": false,
   "VVV/USD:1d:long": false,
   "VVV/USD:1d:short": false,
