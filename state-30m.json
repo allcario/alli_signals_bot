@@ -780,7 +780,7 @@
   "ALT/USD:30m:long": false,
   "ALT/USD:30m:short": false,
   "ARKM/USD:30m:long": false,
-  "ARKM/USD:30m:short": true,
+  "ARKM/USD:30m:short": false,
   "MASK/USD:30m:long": false,
   "MASK/USD:30m:short": false,
   "INIT/USD:30m:long": false,
