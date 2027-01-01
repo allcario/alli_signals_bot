@@ -59,7 +59,7 @@
   "DOT/USD:1d:short": false,
   "PLAY/USD:1d:long": false,
   "PLAY/USD:1d:short": false,
-  "UNI/USD:1d:long": true,
+  "UNI/USD:1d:long": false,
   "UNI/USD:1d:short": false,
   "VVV/USD:1d:long": false,
   "VVV/USD:1d:short": false,
@@ -816,5 +816,11 @@
   "AEVO/USD:1d:long": false,
   "AEVO/USD:1d:short": false,
   "YB/USD:1d:long": false,
-  "YB/USD:1d:short": false
+  "YB/USD:1d:short": false,
+  "EURCV/USD:1d:long": false,
+  "EURCV/USD:1d:short": false,
+  "PROVE/USD:1d:long": false,
+  "PROVE/USD:1d:short": false,
+  "ENJ/USD:1d:long": false,
+  "ENJ/USD:1d:short": false
 }
