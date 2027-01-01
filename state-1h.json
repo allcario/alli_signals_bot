@@ -364,7 +364,7 @@
   "XAN/USD:1h:long": false,
   "XAN/USD:1h:short": true,
   "FIGHT/USD:1h:long": false,
-  "FIGHT/USD:1h:short": false,
+  "FIGHT/USD:1h:short": true,
   "STBL/USD:1h:long": true,
   "STBL/USD:1h:short": false,
   "BICO/USD:1h:long": false,
