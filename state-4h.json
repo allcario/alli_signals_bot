@@ -231,7 +231,7 @@
   "STORJ/USD:4h:short": false,
   "GIGA/USD:4h:long": false,
   "GIGA/USD:4h:short": false,
-  "US/USD:4h:long": false,
+  "US/USD:4h:long": true,
   "US/USD:4h:short": false,
   "THQ/USD:4h:long": false,
   "THQ/USD:4h:short": false,
