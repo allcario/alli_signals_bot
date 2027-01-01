@@ -288,7 +288,7 @@
   "RLC/USD:30m:long": false,
   "RLC/USD:30m:short": false,
   "POPCAT/USD:30m:long": false,
-  "POPCAT/USD:30m:short": true,
+  "POPCAT/USD:30m:short": false,
   "TIA/USD:30m:long": false,
   "TIA/USD:30m:short": false,
   "ICNT/USD:30m:long": false,
@@ -920,7 +920,7 @@
   "JST/USD:30m:long": false,
   "JST/USD:30m:short": true,
   "ENJ/USD:30m:long": false,
-  "ENJ/USD:30m:short": false,
+  "ENJ/USD:30m:short": true,
   "PROVE/USD:30m:long": false,
   "PROVE/USD:30m:short": false
 }
