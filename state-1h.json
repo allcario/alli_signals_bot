@@ -489,7 +489,7 @@
   "2Z/USD:1h:short": false,
   "DOS/USD:1h:long": false,
   "DOS/USD:1h:short": false,
-  "TRUST/USD:1h:long": false,
+  "TRUST/USD:1h:long": true,
   "TRUST/USD:1h:short": false,
   "KNTQ/USD:1h:long": false,
   "KNTQ/USD:1h:short": false,
